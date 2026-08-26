@@ -4,7 +4,7 @@ I am a 20-year-old **GRAPHICS DESIGNER** ⚡, **PROGRAMMER**, & **WEB DEV** 🌐
 Currently, I'm freelancing as a graphic designer and a full-stack software developer. <br />
 
 ---
-### Languages
+### Languages & Frameworks
 
 [![Languages](https://skillicons.dev/icons?i=react,tailwind,js,python,html,css,java,php,mysql,cpp,cs,nodejs&perline=6)]()
 
