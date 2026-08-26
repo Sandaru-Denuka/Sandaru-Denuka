@@ -1,4 +1,5 @@
-I am a 22 years old GRAPHICS DESIGNER⚡, PROGRAMMER & WEB DEV 🌐.
+### Hi 👋, I'm Sandaru
+I am a 20 years old GRAPHICS DESIGNER⚡, PROGRAMMER & WEB DEV 🌐.
 I like to find security bugs on web applications.
 I'm freelancing as a graphics designer and a full-stack software developer.
 
