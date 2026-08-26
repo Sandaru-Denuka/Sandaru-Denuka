@@ -1,6 +1,6 @@
 ### Hi 👋, I'm Sandaru
 
-I am a 20-year-old **GRAPHICS DESIGNER** ⚡, **PROGRAMMER**, & **WEB DEV** 🌐. <br />
+I am a 20-year-old **PROGRAMMER 💻**, **GRAPHICS DESIGNER** ⚡ & **WEB DEV** 🌐. <br />
 Currently, I'm freelancing as a graphic designer and a full-stack software developer. <br />
 
 ---
