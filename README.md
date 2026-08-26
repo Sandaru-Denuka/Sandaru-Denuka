@@ -9,7 +9,7 @@ Currently, I'm freelancing as a graphic designer and a full-stack software devel
 [![Languages](https://skillicons.dev/icons?i=react,tailwind,js,python,html,css,bootstrap,firebase,java,php,mysql,cpp,cs,nodejs&perline=7)]()
 
 ### IDEs & Tools
-[![IDEs](https://skillicons.dev/icons?i=vscode,pycharm,sublime,idea&perline=5)]()
+[![IDEs](https://skillicons.dev/icons?i=vscode,pycharm,sublime,idea,xd,figma&perline=6)]()
 
-### Graphic Design Software
+### Graphic Design Softwares
 [![Design Tools](https://skillicons.dev/icons?i=ps,ai,pr,ae&perline=5)]()
